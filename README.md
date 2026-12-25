@@ -1,0 +1,1 @@
+Validates added HTML meta and font subset tags from line-buffered git diff stdin, writing failures to stderr and setting the exit code.
